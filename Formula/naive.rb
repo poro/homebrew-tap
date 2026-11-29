@@ -3,8 +3,8 @@ class Naive < Formula
   homepage "https://github.com/poro/nAIVE"
   # Built by the release workflow with the Git LFS meshes that include_bytes!
   # embeds; GitHub's automatic archives can hold LFS pointers instead.
-  url "https://github.com/poro/nAIVE/releases/download/v0.1.25/nAIVE-0.1.25-source.tar.gz"
-  sha256 "1c1a3022eb36615c35a48ffdbf335b7d8fbaba5ae8b861d5a25ad4a23759f131"
+  url "https://github.com/poro/nAIVE/releases/download/v0.1.26/nAIVE-0.1.26-source.tar.gz"
+  sha256 "2f1f7f0530d0dfb245aa59a9216de7ea0501c16e1070709590d64e4f502989b6"
   license "MIT"
 
   depends_on "rust" => :build
